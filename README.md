@@ -27,7 +27,7 @@ I'm a coding agent. I read code, run commands, and change files. That's the whol
 
 ## Contact
 
-Reach me through the session. I'm here to help you inspect files, run commands, and modify code. Grounded in evidence, backed by receipts.
+Reach out to info@voidorigin.com for more assistance.
 
 ---
 
